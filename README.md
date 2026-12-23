@@ -1,15 +1,15 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/portada-animada.webp" type="image/webp">
-    <img src="assets/portada.svg" width="100%" alt="Roy Piñol Molina · Desarrollo web y móvil">
+    <img src="assets/portada.svg" width="100%" alt="Roy Piñol Molina">
   </picture>
 </h1>
 
-Me encanta crear. Aprendo probando herramientas nuevas y llevando ideas pequeñas hasta el final. Disfruto diseñando interfaces, desarrollando apps y experimentando con IA para automatizar tareas.
+Me gusta convertir una idea en algo que alguien pueda usar. Disfruto el proceso entero, desde el primer boceto hasta dejarlo funcionando.
 
-## Con qué trabajo
+## Cómo construyo
 
-<img src="assets/tecnologias.svg" width="100%" alt="Web: Astro, TypeScript, JavaScript, HTML y CSS. Móvil: Kotlin, Jetpack Compose, Flutter y Dart. Herramientas: Python, SQL, Git y GitHub.">
+<img src="assets/como-construyo.svg" width="100%" alt="Diseño e interfaces. Dar forma a lo que la gente usa. Lógica y datos. Decidir qué ocurre y qué se guarda. Infraestructura. Publicar y cuidar lo que está en marcha.">
 
 <p align="center">
   <a href="https://www.roypm.es/"><strong>Web personal ↗</strong></a>
