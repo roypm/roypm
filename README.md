@@ -1,5 +1,5 @@
 <p align="center">
   <a href="https://www.roypm.es/">
-    <img src="assets/portada-yoyo-seda.png" width="100%" alt="Roy Piñol Molina. Del diseño al despliegue. Diseño: interfaces claras y fáciles de usar. Datos: lógica, estructura y persistencia. Infraestructura: desplegar y mantener. Ir a roypm.es.">
+    <img src="assets/portada-yoyo-seda-en.png" width="100%" alt="Roy Piñol Molina. From design to deployment. Design: clear, easy-to-use interfaces. Data: logic, structure, and persistence. Infrastructure: deploy and maintain. Visit roypm.es.">
   </a>
 </p>
