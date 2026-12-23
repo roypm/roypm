@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="144" viewBox="0 0 864 144" role="img" aria-labelledby="title">
+  <title id="title">CleanRoll · Limpieza de fotos en Android</title>
+  <defs>
+    <linearGradient id="paper">
+      <stop stop-color="#d8e9ff"/>
+      <stop offset="1" stop-color="#eff6ff"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e55aa" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="863" height="143" rx="15" fill="url(#paper)" stroke="#8ba8d5"/>
+  <rect x="17" y="15" width="151" height="114" rx="9" fill="#b9d6ff"/>
+  <rect x="17" y="15" width="151" height="114" rx="9" fill="url(#dots)"/>
+  <g stroke="#14376b" stroke-width="2.1" stroke-linejoin="round">
+    <rect x="50" y="36" width="66" height="68" rx="7" fill="#86b5fb" transform="rotate(-16 83 70)"/>
+    <g transform="rotate(10 102 73)">
+      <rect x="70" y="35" width="66" height="73" rx="7" fill="#f3f8ff"/>
+      <path d="M77 88l17-19 10 10 10-12 15 21Z" fill="#619eff"/>
+      <circle cx="115" cy="55" r="6" fill="#d9fe70"/>
+    </g>
+  </g>
+  <path d="M47 36q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8Z" fill="#183c7a"/>
+  <g fill="#122d56" font-family="system-ui, sans-serif">
+    <text x="195" y="66" font-size="48" font-weight="750" letter-spacing="-1.5">CleanRoll</text>
+    <text x="197" y="105" font-size="28">Limpieza de fotos en Android</text>
+  </g>
+  <circle cx="811" cy="72" r="28" fill="#193e77"/>
+  <path d="M800 83l22-22m-17 0h17v17" fill="none" stroke="#eef5ff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,25 +1,24 @@
-# 👨‍💻 Roy Piñol Molina - Front-End Developer 🌐
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portada-oscura.svg">
+    <img src="assets/portada-clara.svg" width="100%" alt="Roy Piñol Molina · Desarrollo web y móvil · Barcelona">
+  </picture>
+</h1>
 
-Hello, I'm Roy Piñol Molina, a passionate web developer with knowledge in HTML, CSS, JavaScript, SQL and Python! Although I don't have any work experience yet, I'm actively looking for opportunities to apply my skills and keep learning.
+<p align="center">
+  <a href="https://www.roypm.es/"><strong>Portfolio ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/roy-pi%C3%B1ol-molina/">LinkedIn ↗</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:roymoli15@gmail.com">Email ↗</a>
+</p>
 
-## 📖 About me
+## Proyectos
 
-I'm a self-taught web developer with a great interest in creating modern and functional websites. I love the process of turning an idea into a digital product and I'm constantly looking for new ways to improve my skills and knowledge.
+<a href="https://cleanroll.roypm.es/"><img src="assets/cleanroll.svg" width="100%" alt="CleanRoll · Limpieza de fotos en Android"></a>
 
-## 🛠 Skills
+<a href="https://hourflow.roypm.es/"><img src="assets/hourflow.svg" width="100%" alt="HourFlow · Registro de horas e ingresos"></a>
 
-- HTML 🌐
-- CSS 💅
-- JavaScript ✨
-- SQL 📊
-- Python 🐍
-- Git y GitHub 📂
+<a href="https://cosmereando.roypm.es/"><img src="assets/cosmereando.svg" width="100%" alt="Cosmereando · Guía del universo de Sanderson"></a>
 
-## 📫 Contact
-
-If you're interested in my profile or have any questions, please don't hesitate to contact me at:
-
-- Email: [roymoli15@gmail.com](mailto:roymoli15@gmail.com) 📧
-- LinkedIn: [Roy Piñol Molina](https://www.linkedin.com/in/roy-piñol-molina/) 🔗
-
-Thanks for visiting my GitHub profile! 😊
+[Ver todos los repositorios ↗](https://github.com/roypm?tab=repositories)

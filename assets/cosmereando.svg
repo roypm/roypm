@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="144" viewBox="0 0 864 144" role="img" aria-labelledby="title">
+  <title id="title">Cosmereando · Guía del universo de Sanderson</title>
+  <defs>
+    <linearGradient id="paper">
+      <stop stop-color="#efddff"/>
+      <stop offset="1" stop-color="#fcf1ff"/>
+    </linearGradient>
+    <pattern id="stars" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="1" fill="#ebdafa" opacity=".56"/>
+      <circle cx="17" cy="15" r=".7" fill="#ebdafa" opacity=".45"/>
+    </pattern>
+    <path id="spark" d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12Z"/>
+  </defs>
+  <rect x=".5" y=".5" width="863" height="143" rx="15" fill="url(#paper)" stroke="#b192c5"/>
+  <rect x="17" y="15" width="151" height="114" rx="9" fill="#43245d"/>
+  <rect x="17" y="15" width="151" height="114" rx="9" fill="url(#stars)"/>
+  <circle cx="91" cy="72" r="29" fill="#d7a1ee" stroke="#f6dbff" stroke-width="2"/>
+  <path d="M102 45a29 29 0 0 1-22 54 29 29 0 0 0 22-54Z" fill="#9e68c0"/>
+  <ellipse cx="91" cy="72" rx="51" ry="16" transform="rotate(-24 91 72)" fill="none" stroke="#f6dbff" stroke-width="2"/>
+  <use href="#spark" x="138" y="41" fill="#ffefad"/>
+  <circle cx="52" cy="91" r="4" fill="#ffefad"/>
+  <g fill="#3e2056" font-family="system-ui, sans-serif">
+    <text x="195" y="66" font-size="48" font-weight="750" letter-spacing="-1.5">Cosmereando</text>
+    <text x="197" y="105" font-size="28">Guía del universo de Sanderson</text>
+  </g>
+  <circle cx="811" cy="72" r="28" fill="#532c70"/>
+  <path d="M800 83l22-22m-17 0h17v17" fill="none" stroke="#fcf1ff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
