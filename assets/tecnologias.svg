@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="270" viewBox="0 0 864 270" role="img" aria-labelledby="title description">
+  <title id="title">Tecnologías de Roy</title>
+  <desc id="description">Web: Astro, TypeScript, JavaScript, HTML y CSS. Móvil: Kotlin, Jetpack Compose, Flutter y Dart. Herramientas: Python, SQL, Git y GitHub.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#111d31"/>
+      <stop offset="1" stop-color="#080d16"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="863" height="269" rx="14" fill="url(#panel)" stroke="#384c6a"/>
+  <path d="M25 90h814M25 180h814M89 25v40m0 50v40m0 50v40" fill="none" stroke="#384c6a"/>
+  <g fill="#a2c6ff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2.2">
+    <text x="114" y="34">WEB</text>
+    <text x="114" y="124">MÓVIL</text>
+    <text x="114" y="214">HERRAMIENTAS</text>
+  </g>
+  <g fill="#f3f6ff" font-family="system-ui, sans-serif" font-size="29" font-weight="550">
+    <text x="114" y="68">Astro · TypeScript · JavaScript · HTML/CSS</text>
+    <text x="114" y="158">Kotlin · Jetpack Compose · Flutter · Dart</text>
+    <text x="114" y="248">Python · SQL · Git · GitHub</text>
+  </g>
+  <g fill="none" stroke="#8ab6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M41 39l-8 7 8 7m22-14 8 7-8 7M56 34l-8 24"/>
+    <rect x="41" y="120" width="22" height="32" rx="4"/>
+    <path d="M49 146h6"/>
+    <rect x="36" y="212" width="32" height="26" rx="4"/>
+    <path d="M43 219l5 4-5 4m10 3h7"/>
+  </g>
+</svg>
